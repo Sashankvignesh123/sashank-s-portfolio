@@ -1,0 +1,90 @@
+{
+  "skills": [
+    {
+      "id": "1",
+      "src": "./img/product-chain-1.png",
+      "title": "Front-End",
+      "description":"Frontend development focuses on the user interface and user experience aspects of web applications. It involves using HTML,CSS,JavaScript and React.js to create interactive and visually appealing websites.",
+      "link": "https://drive.google.com/file/d/1xS2UXAVonQwKfxzcXdERkE9uJ_ALMsUL/view?usp=sharing"
+
+       
+
+    },
+    {
+      "id": "2",
+      "src": "/img/tag-1 .png",
+      "title": "Back-End",
+      "description": "A backend using Node.js, Express.js, MongoDB, Mongoose, and Socket.io handles server-side tasks, such as data storage, and database communication, while also enabling real-time interactions.",
+      "link": "https://drive.google.com/file/d/1ikfDuw7TMz5Iop4TJbuUoYDj7HHimFx9/view?usp=sharing "
+
+    },
+    {
+      "id": "3",
+      "src": "./img/feather-pen-2.png",
+      "title": "DBMS",
+      "description": "A Database Management System (DBMS) is software that allows users to efficiently define, create, maintain, and control access to databases. It ensures data integrity, security, and consistency.",
+      "link": "hhttps://drive.google.com/file/d/1VKKi0Gy8R4t1uHK73nC-dC9DxIMVH3nz/view?usp=sharing"
+    },
+    {
+      "id": "4",
+      "src": "./img/feather-pen-1.png",
+      "title": "Java With DSA",
+      "description": "Data structures are organized formats for efficiently storing, managing, and accessing data. Examples include arrays, linked lists, stacks, queues, trees, graphs, hash tables and performance optimization.",
+      "link": "https://drive.google.com/file/d/1TdL9Aa8gbsUIGfsst1pdtGcr-PpMMBoo/view?usp=drive_link"
+
+    }
+  ],
+  "portfolio": [
+    {
+      "id": "1",
+      "src": "./img/placeholder-image.png",
+      "title": "Chat-Application",
+      "description": "I developed a chat application using the MERN stack (MongoDB, Express.js, React.js, Node.js). This project involved real-time messaging, user authentication, and a responsive UI, demonstrating my proficiency in full-stack development and web socket integration.",
+      "link": "https://mern-stack-chat-application-2.onrender.com/"
+    },
+    {
+      "id": "2",
+      "src": "./img/placeholder-image-1.png",
+      "title": "Expense Tracker",
+      "description": "I built an expense tracker using React.js, Bootstrap, HTML, CSS, and JavaScript. This application features real-time data handling, dynamic UI updates, and user-friendly expense management, showcasing my front-end development skills and ability to create interactive web applications.",
+      "link": "https://polite-eclair-5c9f1f.netlify.app/"
+    },
+    {
+      "id": "3",
+      "src": "./img/placeholder-image-2.png",
+      "title": "Ecommerce-Website",
+      "description": "I created an e-commerce website using the MERN stack (MongoDB, Express.js, React.js, Node.js). This project includes product listings, user authentication, a shopping cart, and order management, demonstrating my full-stack development skills and ability to build robust, scalable web applications.",
+      "link": "https://sashankvignesh123.github.io/E-com-MERN/"
+    }
+  ],
+  "testimonial": [
+     {
+      "id": "1",
+      "count": "5",
+      "src": "./img/avatar-image-2.png",
+      "description": "August 2024 - October 2024 Remote",
+      "description-1":"Developed and customized websites using WordPress and XAMPP, enhancing user experience and SEO. Built dynamic web applications with the MERN stack, focusing on seamless frontend and backend integration. Collaborated with team members to create and maintain RESTful APIs, ensuring effective data management and timely project delivery.",
+      "author_name": "GAO Tek Inc",
+      "author_designation": "Intern"
+    },
+    {
+      "id": "2",
+      "count": "5",
+      "src": "./img/avatar-image.png",
+      "description": "Nov 2023 – Dec 2023 Remote ",
+      "description-1":"I undertook a fascinating project developing a temperature converter and Quiz test using JavaScript,Bootstrap, CSS, and HTML. This interactive tool seamlessly converts temperatures between Celsius, Fahrenheit, and Kelvin, demonstrating my proficiency in front-end development and problem-solving skills .",
+      "author_name": "Oasis Infobyte",
+      "author_designation": "Intern"
+    },
+    {
+      "id": "3",
+      "count": "5",
+      "src": "./img/avatar-image-1.png",
+      "description": " May 2023 - October 2023 Remote",
+      "description-1":" I have built dynamic full-stack applications showcasing my expertise across the MERN stack. On the front end, I develop responsive UIs and complex website clones using HTML, CSS, JavaScript, and React.js to master state management and routing. On the back end, I leverage Node.js, Express, and MongoDB to build scalable server-side architectures, highlighted by a real-time chat application powered by Socket.io. ",
+      "author_name": "Coding ninjas",
+      "author_designation": "Trainee"
+    }
+   
+  ]
+}
